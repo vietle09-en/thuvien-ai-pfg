@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>THƯ VIỆN AI - PFG</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="Chia sẻ tri thức – Lan tỏa sức mạnh AI. Tra cứu, sao chép Prompt và công cụ AI đã được duyệt.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="vi_VN">
+<meta property="og:site_name" content="THƯ VIỆN AI - PFG">
+<meta property="og:title" content="THƯ VIỆN AI - PFG">
+<meta property="og:description" content="Chia sẻ tri thức – Lan tỏa sức mạnh AI. Tra cứu, sao chép Prompt và công cụ AI đã được duyệt.">
+<meta property="og:url" content="https://vietle09-en.github.io/thuvien-ai-pfg/">
+<meta property="og:image" content="https://vietle09-en.github.io/thuvien-ai-pfg/banner.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+html,body{margin:0;font-family:"Segoe UI",Roboto,Arial,sans-serif;background:#f4f7fb;color:#14243d}
+.box{max-width:520px;margin:12vh auto 0;padding:24px;text-align:center}
+h1{font-size:24px;margin:0 0 8px;color:#0b4aa2}
+p{font-size:17px;line-height:1.5;margin:8px 0}
+a.btn{display:inline-block;margin-top:14px;padding:13px 22px;border-radius:10px;background:#0b4aa2;color:#fff;font-weight:600;font-size:17px;text-decoration:none}
+.err{color:#b3261e}
+</style>
+</head>
+<body>
+<div class="box">
+  <h1>THƯ VIỆN AI - PFG</h1>
+  <p id="msg">Đang mở thư viện...</p>
+  <a class="btn" id="go" href="#" style="display:none">Mở thư viện</a>
+  <noscript><p>Trình duyệt đang tắt JavaScript. Hãy bật JavaScript để được chuyển tới thư viện.</p></noscript>
+</div>
+<script>
+/* Link /exec của webapp. Thay đúng 1 chỗ này bằng link thật (sao chép nguyên văn từ Manage deployments). */
+var TARGET = "https://script.google.com/macros/s/AKfycbzu2hYa4safl_X-CFdBG9B2SVj7xhhld1W22KX_OQ-DdVSxKAkV85IHQgKk3wZiRH_ExQ/exec";
+(function () {
+  var msg = document.getElementById("msg"), go = document.getElementById("go");
+  if (!/^https:\/\/script\.google\.com\/macros\/s\/[A-Za-z0-9_-]+\/exec$/.test(TARGET)) {
+    msg.textContent = "Trang chưa được cấu hình đúng đường dẫn tới thư viện. Vui lòng báo quản trị.";
+    msg.className = "err";
+    return;
+  }
+  go.href = TARGET; go.style.display = "";
+  location.replace(TARGET);
+})();
+</script>
+</body>
+</html>
